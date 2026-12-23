@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>AI governance | Harbor</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><strong><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#bcb4ff"/><path d="M7 11 16 6 25 11 16 16Z M7 16 16 21 25 16 M7 21 16 26 25 21" fill="none" stroke="#272550" stroke-width="2.2"/></svg>Harbor</strong><span>AI governance</span><a href="https://github.com/JustinRLew/enterprise-ai-governance">Source code</a><button id="reset">Reset demo</button></nav></header>
+<main>
+<div class="bar hero"><div><small id="date"></small><h1>AI use case inventory</h1></div>
+<div class="actions"><button id="brief">Committee report</button><button id="new" class="primary">+ New use case</button></div></div>
+<div id="metrics"></div>
+<div class="grid">
+<section class="queue"><div class="bar"><h2>Inventory</h2><select id="filter" aria-label="Filter inventory"><option>All statuses</option><option>Approved</option><option>In review</option><option>Ready</option><option>Conditional</option><option>Paused</option><option>Reassess</option></select></div>
+<div id="list"></div></section>
+<section id="detail">
+<div id="intro"></div>
+<div id="tabs"><button id="card">Model card</button><button id="controls">Controls</button><button id="monitor">Monitoring</button><button id="history">History</button></div>
+<div id="body"></div>
+</section></div>
+<footer><p>Fictional records · Decisions stay in this tab. Export before leaving.</p>
+<div class="actions"><button id="advance">Advance 14 days</button><label class="upload">Load history<input type="file" aria-label="Load history" id="load" accept=".json"></label><button id="export">Export history</button></div></footer>
+<p id="error" role="alert"></p>
+</main>
+<dialog id="modal"><form id="form">
+<div class="bar"><small id="label"></small><button type="button" id="close">Close</button></div>
+<h2 id="heading"></h2><div id="fields"></div>
+<p id="problem" role="alert"></p><button class="primary" id="submit">Save</button>
+</form></dialog>
+<script type="module" src="app.mjs"></script>
+</html>
